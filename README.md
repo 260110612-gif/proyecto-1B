@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
@@ -58,29 +58,69 @@
 </head>
 <body>
   <header>
-    <h1>Título del proyecto</h1>
-    <p>Equipo: Nombre del equipo</p>
+    <h1>Sistema de Cálculo Geométrico-Vectorial y Evaluador de Impuestos Tecnológicos Mediante Operaciones Lógicas</h1>
+    <p>Equipo: Nombre del alumno</p>
   </header>
 
   <main>
     <section id="objetivo">
       <h2>Objetivo</h2>
-      <p>Por completar en T03.</p>
+      <p>Implementar aplicaciónes en java para que permitan resolver problemas financieros y geometrico-vectoriales mediante la aplicación logica proposicional, operaciones y algoritmos computacionales.</p>
     </section>
 
     <section id="problematica">
       <h2>Problemática</h2>
-      <p>Por completar en T03.</p>
+      <p>La resolución de problemas financieros y matematicos, se necetita amalizar cualquier de las diferentes condiciones y realizar operaciones de manera precisa, para el ámbito financiero es importante determinar correctamente los porcentajes de impuestos según las caracteristicas de una compra; por otro lado en el ámbito geométrico-vectorial,se requiere calcular desplazamientos y distancia entre puntos de un plano carteciano.</p>
     </section>
 
     <section id="metodologia">
       <h2>Metodología</h2>
-      <p>Por completar en T04.</p>
+      <p> La metodología de las 6D permitió organizar el desarrollo del proyecto desde la identificación del problema hasta la documentación de la solución. Mediante estas etapas se busca crear un programa funcional que facilite la identificación de impuestos o exenciones en la compra de equipos informáticos, fortaleciendo los conocimientos de programación, lógica y resolución de problemas. Además, permite relacionar la tecnología con la toma de decisiones responsables y el uso adecuado de la información financiera.</p>
     </section>
 
     <section id="integrantes">
       <h2>Integrantes</h2>
       <table>
+      
+    <h2 align="center">Mi tabla de 5 filas y 4 columnas</h2>
+
+    <table>
+        <tr>
+            <th>Columna 1</th>
+            <th>Columna 2</th>
+            <th>Columna 3</th>
+            <th>Columna 4</th>
+        </tr>
+
+        <tr>
+            <td>Dato 1</td>
+            <td>Dato 2</td>
+            <td>Dato 3</td>
+            <td>Dato 4</td>
+        </tr>
+
+        <tr>
+            <td>Dato 5</td>
+            <td>Dato 6</td>
+            <td>Dato 7</td>
+            <td>Dato 8</td>
+        </tr>
+
+        <tr>
+            <td>Dato 9</td>
+            <td>Dato 10</td>
+            <td>Dato 11</td>
+            <td>Dato 12</td>
+        </tr>
+
+        <tr>
+            <td>Dato 13</td>
+            <td>Dato 14</td>
+            <td>Dato 15</td>
+            <td>Dato 16</td>
+        </tr>
+    </table>
+
         <thead>
           <tr>
             <th>Nombre</th>
