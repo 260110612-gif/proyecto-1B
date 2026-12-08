@@ -6,6 +6,7 @@
   <title>Proyecto Integrador 1B</title>
   <style>
     body {
+      
       font-family: Arial, sans-serif;
       line-height: 1.6;
       margin: 0 auto;
@@ -13,8 +14,19 @@
       padding: 24px;
       color: #1f2937;
       background-color: #ffffff;
-    }
+    
+ {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #eef1f5;
+    color: #303b4a;
+    line-height: 1.7;
+}
     header {
       border-bottom: 2px solid #e5e7eb;
       margin-bottom: 24px;
@@ -95,10 +107,10 @@
         <tbody>
           <tr>
             <td>Juan Emmanuel Pérez Martin</td>
-            <td>000000000</td>
+            <td>260110612</td>
             <td>260110612@itsoeh.edu.mx</td>
-            <td><img src="img/integrantes/nombre-apellido.jpg" alt="Foto formal de integrante" width="100" /></td>
-            <td><a href="https://usuario.github.io/" target="_blank" rel="noopener noreferrer">Página personal</a></td>
+            <td><img src"imagenJuan Emmanuel-Perez.jpg" alt="Foto formal de integrante" width="100" /></td>
+            <td><a href="https://260110612-gif.github.io/juan-/" target="_blank" rel="noopener noreferrer">Página personal</a></td>
           </tr>
         </tbody>
         <tbody>
@@ -142,13 +154,198 @@
 
     <section id="resultados">
       <h2>Análisis de resultados</h2>
-      <p>Por completar en T12.</p>
+      <h2>Problema 1: Evaluador Fiscal</h2>
+      <p>El problema consiste en desarrollar un programa denominado Evaluador fiscal, cuyo propósito principal es determinar de manera automática el porcentaje de impuesto que debe aplicarse a la compra de equipos informáticos, tomando en cuenta dos condiciones fundamentales. La primera consiste en identificar si la persona que realiza la compra es un estudiante acreditado (P), y la segunda permite verificar si el producto adquirido pertenece al catálogo educativo (Q..</p>
+       <p>desarrollar este programa surge de la importancia de facilitar los procedimientos relacionados con el cálculo de impuestos, evitando errores que pueden presentarse cuando las operaciones se realizan manualmente. Para ello, se busca implementar un sistema que permita ingresar el precio de un producto y seleccionar las condiciones correspondientes para obtener un resultado de manera rápida y ordenada.
+El funcionamiento del evaluador se basa en la combinación de dos valores lógicos, verdadero o falso, que representan las condiciones anteriormente mencionadas. Dependiendo de la combinación obtenida, el programa determina si la compra está exenta de impuestos, si debe aplicarse una tasa del 8 % o si corresponde una tasa del 16 %.</p> 
+<h2>Pruebas manuales</h2>
+
+<p>
+Se realizaron diez casos distintos para comprobar
+el funcionamiento del programa Evaluador Fiscal.
+</p>
+
+<style>
+.tabla-scroll {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla-pruebas {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    background: white;
+    color: #303b49;
+}
+
+.tabla-pruebas th {
+    background: #142b49;
+    color: white;
+    padding: 14px;
+    border: 1px solid #d1d9e2;
+}
+
+.tabla-pruebas td {
+    padding: 13px;
+    text-align: center;
+    border: 1px solid #d1d9e2;
+}
+
+.tabla-pruebas tr:nth-child(even) {
+    background: #eaf0f6;
+}
+</style>
+
+<div class="tabla-scroll">
+
+<table class="tabla-pruebas">
+
+<thead>
+<tr>
+    <th>Caso</th>
+    <th>Entradas</th>
+    <th>Cálculo manual</th>
+    <th>Esperado</th>
+    <th>Obtenido</th>
+    <th>Coincide</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>1</td>
+<td>$1,000<br>P: V<br>Q: V</td>
+<td>1000 × 0 % = 0</td>
+<td>$0 impuesto<br>$1,000 total</td>
+<td>$0 impuesto<br>$1,000 total</td>
+<td>Sí</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>$1,000<br>P: V<br>Q: F</td>
+<td>1000 × 8 % = 80</td>
+<td>$80 impuesto<br>$1,080 total</td>
+<td>$80 impuesto<br>$1,080 total</td>
+<td>Sí</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>$1,000<br>P: F<br>Q: V</td>
+<td>1000 × 8 % = 80</td>
+<td>$80 impuesto<br>$1,080 total</td>
+<td>$80 impuesto<br>$1,080 total</td>
+<td>Sí</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>$1,000<br>P: F<br>Q: F</td>
+<td>1000 × 16 % = 160</td>
+<td>$160 impuesto<br>$1,160 total</td>
+<td>$160 impuesto<br>$1,160 total</td>
+<td>Sí</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>$2,500<br>P: V<br>Q: V</td>
+<td>2500 × 0 % = 0</td>
+<td>$0 impuesto<br>$2,500 total</td>
+<td>$0 impuesto<br>$2,500 total</td>
+<td>Sí</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>$1,500<br>P: V<br>Q: F</td>
+<td>1500 × 8 % = 120</td>
+<td>$120 impuesto<br>$1,620 total</td>
+<td>$120 impuesto<br>$1,620 total</td>
+<td>Sí</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>$999<br>P: F<br>Q: V</td>
+<td>999 × 8 % = 79.92</td>
+<td>$79.92 impuesto<br>$1,078.92 total</td>
+<td>$79.92 impuesto<br>$1,078.92 total</td>
+<td>Sí</td>
+</tr>
+
+<tr>
+<td>8</td>
+<td>$5,000<br>P: F<br>Q: F</td>
+<td>5000 × 16 % = 800</td>
+<td>$800 impuesto<br>$5,800 total</td>
+<td>$800 impuesto<br>$5,800 total</td>
+<td>Sí</td>
+</tr>
+
+<tr>
+<td>9</td>
+<td>$0<br>P: V<br>Q: F</td>
+<td>0 × 8 % = 0</td>
+<td>$0 impuesto<br>$0 total</td>
+<td>$0 impuesto<br>$0 total</td>
+<td>Sí</td>
+</tr>
+
+<tr>
+<td>10</td>
+<td>-$100<br>P: F<br>Q: F</td>
+<td>Precio negativo</td>
+<td>Dato inválido</td>
+<td>Dato rechazado</td>
+<td>Sí</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
     </section>
 
     <section id="conclusion">
       <h2>Conclusión</h2>
-      <p>Por completar en T12.</p>
+      <p>En este ejercicio, el programa ayudó a resolver el problema de manera más rápida y sencilla, aplicando los conocimientos aprendidos en clase. Al ingresar los datos solicitados, el programa realizó los cálculos correspondientes y mostró el resultado de forma correcta.Este trabajo permitió comprender mejor cómo funciona la programación y cómo se puede utilizar para resolver problemas matemáticos de la vida cotidiana. Además, ayudó a practicar el uso de variables, operaciones y estructuras básicas en el programa.</p>
     </section>
+      <section id="resultados">
+     
+      <h2>Problema 2:Distancia entre dos puntos</h2>
+      <p>En este ejercicio, el programa encuentra la distancia que hay entre dos puntos del plano cartesiano. Primero calcula cuánto cambia la coordenada X y cuánto cambia la coordenada Y. Después utiliza esos resultados en la fórmula de distancia. </p>
+  import math
+
+
+x1 = float(input("Ingresa x1: "))
+y1 = float(input("Ingresa y1: "))
+
+
+x2 = float(input("Ingresa x2: "))
+y2 = float(input("Ingresa y2: "))
+
+
+dx = x2 - x1
+dy = y2 - y1
+
+
+d = math.sqrt((dx)**2 + (dy)**2)
+
+print("Cambio en X:", dx)
+print("Cambio en Y:", dy)
+print("La distancia entre los puntos es:", d)
+
+<section id="conclusion">
+      <h2>Conclusión problema 2</h2>
+  <p>Con este ejercicio se puso en práctica el cálculo de la distancia entre dos puntos y el uso del teorema de Pitágoras. Los casos de prueba muestran que la fórmula permite obtener el resultado esperado en distintas situaciones. Además, validar las coordenadas ayuda a que el programa no trabaje con datos incompletos o incorrectos. </p>
+
+  <section id="conclusion">
+      <h2>Conclusión General</h2>
+    <p>Al trabajar en estos dos problemas, se aplicaron en Java tanto condiciones lógicas como fórmulas matemáticas. En el evaluador fiscal, el resultado depende de las características de la compra; en el cálculo de distancia, depende de las coordenadas de los puntos. Las pruebas ayudan a comprobar que cada programa siga las instrucciones y muestran por qué es importante revisar los datos antes de realizar un cálculo. </p>
   </main>
 </body>
 </html>
