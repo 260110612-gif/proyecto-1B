@@ -109,8 +109,8 @@
             <td>Juan Emmanuel Pérez Martin</td>
             <td>260110612</td>
             <td>260110612@itsoeh.edu.mx</td>
-           <td><img src="" alt="Foto formal de integrante" width="100" /></td>
-            <td><a href="https://260110612-gif.github.io/juan-/" target="_blank" rel="noopener noreferrer">Página personal</a></td>
+           <td><img src="imagenJuan Emmanuel-Perez.jpg.jpeg" alt="Foto formal de integrante" width="100" /></td>
+            <td><a href="https://260110612-gif.github.io/juan-/" target="_blank" rel="noopener noreferrer">My page_Juan</a></td>
           </tr>
         </tbody>
         <tbody>
@@ -128,7 +128,7 @@
             <td>000000000</td>
             <td>usuario@institucion.edu.mx</td>
             <td><img src="img/integrantes/nombre-apellido.jpg" alt="Foto formal de integrante" width="100" /></td>
-            <td><a href="https://usuario.github.io/" target="_blank" rel="noopener noreferrer">My page_Juan</a></td>
+            <td><a href="https://usuario.github.io/" target="_blank" rel="noopener noreferrer">Página personalMy page_Juan</a></td>
           </tr>
         </tbody>
         <tbody>
@@ -464,7 +464,7 @@ el funcionamiento del programa Evaluador Fiscal.
   </p>
 </div>
   
-</div>
+
 <section id="conclusion">
       <h2>Conclusión problema 2</h2>
   <p>Con este ejercicio se puso en práctica el cálculo de la distancia entre dos puntos y el uso del teorema de Pitágoras. Los casos de prueba muestran que la fórmula permite obtener el resultado esperado en distintas situaciones. Además, validar las coordenadas ayuda a que el programa no trabaje con datos incompletos o incorrectos. </p>
