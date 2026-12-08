@@ -110,8 +110,10 @@
             <td>260110612</td>
             <td>260110612@itsoeh.edu.mx</td>
             <td>
-            <img> src="imagenJuan Emmanuel-Perez.jpg />
-            </td>
+    <img src="imagenJuanEmmanuel-Perez.jpg"
+         alt="Foto de Juan Emmanuel"
+         width="150">
+</td>
             <td><a href="https://260110612-gif.github.io/juan-/" target="_blank" rel="noopener noreferrer">Página personal</a></td>
           </tr>
         </tbody>
@@ -130,7 +132,7 @@
             <td>000000000</td>
             <td>usuario@institucion.edu.mx</td>
             <td><img src="img/integrantes/nombre-apellido.jpg" alt="Foto formal de integrante" width="100" /></td>
-            <td><a href="https://usuario.github.io/" target="_blank" rel="noopener noreferrer">Página personal</a></td>
+            <td><a href="https://usuario.github.io/" target="_blank" rel="noopener noreferrer">My page_Juan</a></td>
           </tr>
         </tbody>
         <tbody>
@@ -353,7 +355,7 @@ el funcionamiento del programa Evaluador Fiscal.
     <p>
         d = √((Δx)² + (Δy)²)
     </p>
-
+</div>
   <p>Por ejemplo, si el punto inicial es P1 = (0, 0) y el punto final es P2 = (1, 1), el cambio en X es 1 y el cambio en Y también es 1. Al aplicar la fórmula, la distancia es √2, es decir, aproximadamente 1.4142 unidades.</p>
 <style>
 .tabla-distancia {
@@ -455,6 +457,7 @@ el funcionamiento del programa Evaluador Fiscal.
 </div>
 
 <div class="texto-distancia">
+  <p>
     Estos ejemplos sirven para comprobar que la fórmula
     funciona con coordenadas negativas, cuando los dos
     puntos son iguales y cuando el movimiento ocurre
@@ -462,6 +465,7 @@ el funcionamiento del programa Evaluador Fiscal.
     queda vacía o se escribe algo que no sea un número,
     el programa debe mostrar un aviso en lugar de
     intentar calcular la distancia.
+  </p>
 </div>
   
 </div>
