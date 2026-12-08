@@ -81,45 +81,7 @@
     <section id="integrantes">
       <h2>Integrantes</h2>
       <table>
-      
-    <h2 align="center">Mi tabla de 5 filas y 4 columnas</h2>
 
-    <table>
-        <tr>
-            <th>Columna 1</th>
-            <th>Columna 2</th>
-            <th>Columna 3</th>
-            <th>Columna 4</th>
-        </tr>
-
-        <tr>
-            <td>Dato 1</td>
-            <td>Dato 2</td>
-            <td>Dato 3</td>
-            <td>Dato 4</td>
-        </tr>
-
-        <tr>
-            <td>Dato 5</td>
-            <td>Dato 6</td>
-            <td>Dato 7</td>
-            <td>Dato 8</td>
-        </tr>
-
-        <tr>
-            <td>Dato 9</td>
-            <td>Dato 10</td>
-            <td>Dato 11</td>
-            <td>Dato 12</td>
-        </tr>
-
-        <tr>
-            <td>Dato 13</td>
-            <td>Dato 14</td>
-            <td>Dato 15</td>
-            <td>Dato 16</td>
-        </tr>
-    </table>
 
         <thead>
           <tr>
@@ -130,6 +92,42 @@
             <th>Página personal (GitHub Pages)</th>
           </tr>
         </thead>
+        <tbody>
+          <tr>
+            <td>Juan Emmanuel Pérez Martin</td>
+            <td>000000000</td>
+            <td>260110612@itsoeh.edu.mx</td>
+            <td><img src="img/integrantes/nombre-apellido.jpg" alt="Foto formal de integrante" width="100" /></td>
+            <td><a href="https://usuario.github.io/" target="_blank" rel="noopener noreferrer">Página personal</a></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr>
+            <td>Nombre completo</td>
+            <td>000000000</td>
+            <td>usuario@institucion.edu.mx</td>
+            <td><img src="img/integrantes/nombre-apellido.jpg" alt="Foto formal de integrante" width="100" /></td>
+            <td><a href="https://usuario.github.io/" target="_blank" rel="noopener noreferrer">Página personal</a></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr>
+            <td>Nombre completo</td>
+            <td>000000000</td>
+            <td>usuario@institucion.edu.mx</td>
+            <td><img src="img/integrantes/nombre-apellido.jpg" alt="Foto formal de integrante" width="100" /></td>
+            <td><a href="https://usuario.github.io/" target="_blank" rel="noopener noreferrer">Página personal</a></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr>
+            <td>Nombre completo</td>
+            <td>000000000</td>
+            <td>usuario@institucion.edu.mx</td>
+            <td><img src="img/integrantes/nombre-apellido.jpg" alt="Foto formal de integrante" width="100" /></td>
+            <td><a href="https://usuario.github.io/" target="_blank" rel="noopener noreferrer">Página personal</a></td>
+          </tr>
+        </tbody>
         <tbody>
           <tr>
             <td>Nombre completo</td>
