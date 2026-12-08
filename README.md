@@ -71,7 +71,7 @@
 <body>
   <header>
     <h1>Sistema de Cálculo Geométrico-Vectorial y Evaluador de Impuestos Tecnológicos Mediante Operaciones Lógicas</h1>
-    <p>Equipo: Nombre del alumno</p>
+    <p> Nombre del alumno: Juan Emmanuel Pérez Martin</p>
   </header>
 
   <main>
@@ -109,11 +109,7 @@
             <td>Juan Emmanuel Pérez Martin</td>
             <td>260110612</td>
             <td>260110612@itsoeh.edu.mx</td>
-            <td>
-    <img src="imagenJuanEmmanuel-Perez.jpg"
-         alt="Foto de Juan Emmanuel"
-         width="150">
-</td>
+           <td><img src="" alt="Foto formal de integrante" width="100" /></td>
             <td><a href="https://260110612-gif.github.io/juan-/" target="_blank" rel="noopener noreferrer">Página personal</a></td>
           </tr>
         </tbody>
