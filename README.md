@@ -109,7 +109,9 @@
             <td>Juan Emmanuel Pérez Martin</td>
             <td>260110612</td>
             <td>260110612@itsoeh.edu.mx</td>
-            <td><img src"imagenJuan Emmanuel-Perez.jpg" alt="Foto formal de integrante" width="100" /></td>
+            <td>
+            <img> src="imagenJuan Emmanuel-Perez.jpg />
+            </td>
             <td><a href="https://260110612-gif.github.io/juan-/" target="_blank" rel="noopener noreferrer">Página personal</a></td>
           </tr>
         </tbody>
@@ -311,7 +313,7 @@ el funcionamiento del programa Evaluador Fiscal.
     </section>
 
     <section id="conclusion">
-      <h2>Conclusión</h2>
+      <h2>Conclusión problema 1</h2>
       <p>En este ejercicio, el programa ayudó a resolver el problema de manera más rápida y sencilla, aplicando los conocimientos aprendidos en clase. Al ingresar los datos solicitados, el programa realizó los cálculos correspondientes y mostró el resultado de forma correcta.Este trabajo permitió comprender mejor cómo funciona la programación y cómo se puede utilizar para resolver problemas matemáticos de la vida cotidiana. Además, ayudó a practicar el uso de variables, operaciones y estructuras básicas en el programa.</p>
     </section>
       <section id="resultados">
@@ -320,25 +322,149 @@ el funcionamiento del programa Evaluador Fiscal.
       <p>En este ejercicio, el programa encuentra la distancia que hay entre dos puntos del plano cartesiano. Primero calcula cuánto cambia la coordenada X y cuánto cambia la coordenada Y. Después utiliza esos resultados en la fórmula de distancia. </p>
   import math
 
+<style>
+.formula-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 20px 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    font-family: Arial, sans-serif;
+    color: #303b49;
+    font-size: 22px;
+}
 
-x1 = float(input("Ingresa x1: "))
-y1 = float(input("Ingresa y1: "))
+.formula-card p {
+    margin: 0;
+}
+</style>
 
 
-x2 = float(input("Ingresa x2: "))
-y2 = float(input("Ingresa y2: "))
+<div class="formula-card">
+    <p>
+        Δx = x₂ - x₁, &nbsp;&nbsp;
+        Δy = y₂ - y₁
+    </p>
+</div>
 
 
-dx = x2 - x1
-dy = y2 - y1
 
+<div class="formula-card">
+    <p>
+        d = √((Δx)² + (Δy)²)
+    </p>
 
-d = math.sqrt((dx)**2 + (dy)**2)
+  <p>Por ejemplo, si el punto inicial es P1 = (0, 0) y el punto final es P2 = (1, 1), el cambio en X es 1 y el cambio en Y también es 1. Al aplicar la fórmula, la distancia es √2, es decir, aproximadamente 1.4142 unidades.</p>
+<style>
+.tabla-distancia {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+}
 
-print("Cambio en X:", dx)
-print("Cambio en Y:", dy)
-print("La distancia entre los puntos es:", d)
+.tabla-distancia table {
+    width: 100%;
+    min-width: 480px;
+    border-collapse: collapse;
+    background: white;
+    color: #303b49;
+    font-family: Arial, sans-serif;
+}
 
+.tabla-distancia th {
+    background: #142b49;
+    color: white;
+    padding: 16px 10px;
+    border: 1px solid #d5dce4;
+}
+
+.tabla-distancia td {
+    padding: 17px 10px;
+    text-align: center;
+    border: 1px solid #d5dce4;
+}
+
+.tabla-distancia tr:nth-child(even) {
+    background: #eaf0f6;
+}
+
+.texto-distancia {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 20px 0;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #3d4651;
+    text-align: justify;
+}
+</style>
+
+<div class="texto-distancia">
+    Para revisar el cálculo en otras situaciones,
+    se pueden usar estos casos:
+</div>
+
+<div class="tabla-distancia">
+<table>
+    <thead>
+        <tr>
+            <th>Punto inicial</th>
+            <th>Punto final</th>
+            <th>Δx</th>
+            <th>Δy</th>
+            <th>Distancia</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>(0, 0)</td>
+            <td>(1, 1)</td>
+            <td>1</td>
+            <td>1</td>
+            <td>1.4142</td>
+        </tr>
+
+        <tr>
+            <td>(-2, 3)</td>
+            <td>(4, -5)</td>
+            <td>6</td>
+            <td>-8</td>
+            <td>10</td>
+        </tr>
+
+        <tr>
+            <td>(2, -1)</td>
+            <td>(2, -1)</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+
+        <tr>
+            <td>(1, 2)</td>
+            <td>(6, 2)</td>
+            <td>5</td>
+            <td>0</td>
+            <td>5</td>
+        </tr>
+    </tbody>
+</table>
+</div>
+
+<div class="texto-distancia">
+    Estos ejemplos sirven para comprobar que la fórmula
+    funciona con coordenadas negativas, cuando los dos
+    puntos son iguales y cuando el movimiento ocurre
+    solamente en uno de los ejes. Si alguna coordenada
+    queda vacía o se escribe algo que no sea un número,
+    el programa debe mostrar un aviso en lugar de
+    intentar calcular la distancia.
+</div>
+  
+</div>
 <section id="conclusion">
       <h2>Conclusión problema 2</h2>
   <p>Con este ejercicio se puso en práctica el cálculo de la distancia entre dos puntos y el uso del teorema de Pitágoras. Los casos de prueba muestran que la fórmula permite obtener el resultado esperado en distintas situaciones. Además, validar las coordenadas ayuda a que el programa no trabaje con datos incompletos o incorrectos. </p>
