@@ -109,7 +109,7 @@
             <td>Juan Emmanuel Pérez Martin</td>
             <td>260110612</td>
             <td>260110612@itsoeh.edu.mx</td>
-           <td><img src="imagenJuan Emmanuel-Perez.jpg.jpeg" alt="Foto formal de integrante" width="100" /></td>
+           <td><img src="imagenJuan Emmanuel-Perez.jpg" width="100" /></td>
             <td><a href="https://260110612-gif.github.io/juan-/" target="_blank" rel="noopener noreferrer">My page_Juan</a></td>
           </tr>
         </tbody>
